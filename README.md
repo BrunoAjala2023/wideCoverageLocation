@@ -22,7 +22,7 @@ O projeto tem como objetivo apresentar um layout moderno e responsivo para um se
 
 <p align="center">
 
-<img src="./img/DESAFIO1.png" width="400">
+<img src="./img/preview.png" width="400">
 
 </p>
 
